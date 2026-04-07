@@ -1,0 +1,15 @@
+src/db/queries.ts(1,29): error TS6307: File 'C:/Users/LE ANH/Documents/app sac pin/src/db/schema.ts' is not listed within the file list of project 'C:/Users/LE ANH/Documents/app sac pin/tsconfig.node.json'. Projects must list all files or use an 'include' pattern.
+  The file is in the program because:
+    Imported via './schema' from file 'C:/Users/LE ANH/Documents/app sac pin/src/db/queries.ts'
+    Imported via '../db/schema' from file 'C:/Users/LE ANH/Documents/app sac pin/src/main/index.ts'
+src/main/batteryPoller.ts(2,29): error TS6307: File 'C:/Users/LE ANH/Documents/app sac pin/src/db/queries.ts' is not listed within the file list of project 'C:/Users/LE ANH/Documents/app sac pin/tsconfig.node.json'. Projects must list all files or use an 'include' pattern.
+  The file is in the program because:
+    Imported via '../db/queries' from file 'C:/Users/LE ANH/Documents/app sac pin/src/main/batteryPoller.ts'
+    Imported via '../db/queries' from file 'C:/Users/LE ANH/Documents/app sac pin/src/main/powerMonitor.ts'
+    Imported via '../../db/queries' from file 'C:/Users/LE ANH/Documents/app sac pin/src/main/ipc/historyHandlers.ts'
+src/main/index.ts(27,61): error TS2749: 'nativeImage' refers to a value, but is being used as a type here. Did you mean 'typeof nativeImage'?
+src/main/index.ts(171,14): error TS2339: Property 'isQuitting' does not exist on type 'App'.
+src/main/index.ts(229,13): error TS2300: Duplicate identifier 'App'.
+src/main/index.ts(334,7): error TS2339: Property 'isQuitting' does not exist on type 'App'.
+src/main/ipc/settingsHandlers.ts(52,3): error TS2322: Type 'ElectronStore<{ sounds: { plug_in: { file: string; volume: number; preset: string; }; unplug: { file: string; volume: number; preset: string; }; low_battery: { file: string; volume: number; preset: string; }; full_battery: { ...; }; }; ... 16 more ...; autoLaunch: boolean; }>' is not assignable to type 'ElectronStore<Record<string, unknown>>'.
+  Type 'Record<string, unknown>' is missing the following properties from type '{ sounds: { plug_in: { file: string; volume: number; preset: string; }; unplug: { file: string; volume: number; preset: string; }; low_battery: { file: string; volume: number; preset: string; }; full_battery: { ...; }; }; ... 16 more ...; autoLaunch: boolean; }': sounds, masterVolume, masterMuted, equalizer, and 14 more.
